@@ -1,0 +1,49 @@
+{
+  "mod_info": {
+    "version": "1.0",
+    "author": "Modder"
+  },
+  "entities": [
+    {
+      "id": "sword_iron",
+      "type": "weapon",
+      "name": "Iron Sword",
+      "description": "A basic sword made of iron.",
+      "stats": {
+        "damage": 10,
+        "durability": 100
+      },
+      "modifiers": [
+        {
+          "type": "bleed",
+          "tooltip": "Causes bleeding over time."
+        }
+      ]
+    },
+    {
+      "id": "npc_guard",
+      "type": "character",
+      "name": "City Guard",
+      "dialogue": [
+        {
+          "id": "greeting",
+          "text": "Halt! Who goes there?"
+        },
+        {
+          "id": "idle",
+          "text": "It's a quiet night."
+        }
+      ]
+    }
+  ],
+  "ui": {
+    "main_menu": {
+      "button_start": {
+        "label": "Start Game"
+      },
+      "button_quit": {
+        "label": "Quit"
+      }
+    }
+  }
+}

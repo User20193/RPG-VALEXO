@@ -1,0 +1,49 @@
+{
+    "mod_info": {
+        "version": "1.0",
+        "author": "Modder"
+    },
+    "entities": [
+        {
+            "id": "sword_iron",
+            "type": "weapon",
+            "name": "Железный Меч",
+            "description": "Обычный меч из железа.",
+            "stats": {
+                "damage": 10,
+                "durability": 100
+            },
+            "modifiers": [
+                {
+                    "type": "bleed",
+                    "tooltip": "Вызывает кровотечение со временем."
+                }
+            ]
+        },
+        {
+            "id": "npc_guard",
+            "type": "character",
+            "name": "Городская стража",
+            "dialogue": [
+                {
+                    "id": "greeting",
+                    "text": "Стой! Кто туда ходит?"
+                },
+                {
+                    "id": "idle",
+                    "text": "Это тихая ночь."
+                }
+            ]
+        }
+    ],
+    "ui": {
+        "main_menu": {
+            "button_start": {
+                "label": "Начать игру"
+            },
+            "button_quit": {
+                "label": "Покидать"
+            }
+        }
+    }
+}
